@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0d111b;
+    color: #f1f3f8;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cabecalho {
+    background-color: #111827;
+    border-bottom: 1px solid #263044;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.menu {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span,
+.inicio h1 span {
+    color: #8b7cf6;
+}
+
+.lista-menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.lista-menu a {
+    color: #d5d9e4;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.lista-menu a:hover,
+.lista-menu a:focus {
+    color: #a99fff;
+}
+
+.botao-menu {
+    display: none;
+    border: 0;
+    background: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.inicio {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.texto-inicio {
+    max-width: 600px;
+}
+
+.saudacao {
+    color: #a99fff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.inicio h2 {
+    color: #c4c9d6;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+
+.descricao {
+    color: #aeb6c7;
+    max-width: 560px;
+    margin-bottom: 28px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #7665e8;
+    color: #ffffff;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.botao:hover,
+.botao:focus {
+    background-color: #6251d1;
+    transform: translateY(-2px);
+}
+
+.foto-container {
+    width: 300px;
+    height: 350px;
+    flex-shrink: 0;
+    border: 3px solid #7665e8;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #20283a;
+}
+
+.foto-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.secao {
+    padding-top: 85px;
+    padding-bottom: 85px;
+    scroll-margin-top: 75px;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.titulo-secao h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.titulo-secao > p:last-child {
+    color: #aeb6c7;
+}
+
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card-tecnologia {
+    background-color: #151d2c;
+    border: 1px solid #28334a;
+    border-radius: 10px;
+    padding: 24px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card-tecnologia:hover {
+    transform: translateY(-5px);
+    border-color: #8b7cf6;
+}
+
+.icone-tecnologia {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    background-color: #29264c;
+    color: #b8adff;
+    border-radius: 9px;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.card-tecnologia h3 {
+    margin-bottom: 5px;
+}
+
+.card-tecnologia p {
+    color: #aeb6c7;
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.nivel {
+    color: #b8adff;
+    font-size: 12px;
+}
+
+.secao-alternada {
+    background-color: #111827;
+}
+
+.grade-skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.skill {
+    background-color: #1a2436;
+    border: 1px solid #2c3850;
+    border-radius: 8px;
+    padding: 18px 12px;
+    text-align: center;
+    color: #dce0eb;
+}
+
+.formulario {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.formulario label {
+    margin-top: 8px;
+    color: #dce0eb;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #35415a;
+    border-radius: 6px;
+    background-color: #151d2c;
+    color: #ffffff;
+    font: inherit;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: 2px solid #8b7cf6;
+    border-color: transparent;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario .botao {
+    margin-top: 12px;
+}
+
+.mensagem-formulario {
+    min-height: 24px;
+    color: #b8adff;
+}
+
+.links-contato {
+    max-width: 650px;
+    margin: 25px auto 0;
+    color: #aeb6c7;
+}
+
+.links-contato p {
+    margin: 6px 0;
+}
+
+.links-contato strong {
+    color: #f1f3f8;
+}
+
+.rodape {
+    padding: 22px 5%;
+    text-align: center;
+    background-color: #090d15;
+    color: #929bad;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .inicio {
+        min-height: auto;
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .foto-container {
+        width: 230px;
+        height: 270px;
+    }
+
+    .grade-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade-skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .botao-menu {
+        display: block;
+    }
+
+    .lista-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background-color: #111827;
+        flex-direction: column;
+        gap: 17px;
+        text-align: center;
+        border-bottom: 1px solid #263044;
+    }
+
+    .lista-menu.aberto {
+        display: flex;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    .inicio h2 {
+        font-size: 18px;
+    }
+
+    .secao {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 29px;
+    }
+
+    .grade-cards,
+    .grade-skills {
+        grid-template-columns: 1fr;
+    }
+}
